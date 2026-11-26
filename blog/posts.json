@@ -11,7 +11,7 @@
       ],
       "description": "Demo",
       "body": "Hello",
-      "draft": true
+      "draft": false
     }
   ]
 }
