@@ -1,0 +1,64 @@
+{
+  "posts": [
+    {
+      "slug": "how-i-built-gather",
+      "title": "How I Built Gather: Private Event Photo Sharing with Flutter",
+      "date": "2026-11-20",
+      "author": "Devraj Bhatta",
+      "image": "/assets/img/Gather_Available_Banner.png",
+      "tags": ["Flutter", "Firebase", "MobileApp"],
+      "description": "The story behind Gather: why I built it, how friends join a group with a PIN or QR code, and what I learned shipping one Flutter codebase to both app stores.",
+      "body": "Every event ends the same way: fifty people, five hundred photos, and nobody can find them a week later. Some are in a group chat, some are on Instagram, and the best ones are stuck on a phone that never got backed up.\n\nI built **Gather** to fix that. One private group per event, where everyone's photos and videos land in the same place.\n\n## Keeping it private, but easy to join\n\nThe hardest design problem was balancing privacy with convenience. Nobody wants to create an account just to see birthday photos. So Gather lets people join a group three ways:\n\n- **A 6-digit PIN** you can read out loud at the table\n- **A QR code** for when everyone is in the same room\n- **An invite link** for the friends who left early\n\n## Organising the chaos\n\nInside a group, moments can be sorted into shared folders, filtered by photos or videos, and searched by person. Favourites live in their own space so the best shots are always one tap away.\n\n## One codebase, two stores\n\nGather is written in Flutter, so the same code runs on iOS and Android. That meant I could spend my time on the experience instead of building everything twice.\n\n> The best feature is the one people don't notice: everything is just *there* when they open the app.\n\nIf you have an idea that needs the same kind of care, [let's talk](/#contact)."
+    },
+    {
+      "slug": "one-codebase-two-stores",
+      "title": "One Codebase, Two Stores: Why I Build Client Apps in Flutter",
+      "date": "2026-11-08",
+      "author": "Devraj Bhatta",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=70",
+      "tags": ["Flutter", "iOS", "Android"],
+      "description": "Building two native apps doubles the cost and the bugs. Here is why Flutter is my default for client projects, and the rare cases where it isn't.",
+      "body": "When a client asks for an app, they almost always mean *both* iOS and Android. Building two separate native apps doubles the work, the testing and the maintenance.\n\n## What Flutter gives my clients\n\n- **One codebase** that ships to both stores\n- **Consistent design** on every device, pixel for pixel\n- **Fast iteration**, thanks to hot reload while we review screens together\n- **Lower long-term cost**, because every fix lands on both platforms at once\n\n## When I'd choose something else\n\nFlutter isn't the answer to everything. If an app depends heavily on brand-new platform features on day one, or is essentially a thin wrapper around one native SDK, native code can be the better call. I'll always tell you which one fits your project, even if it's not the one I'd enjoy building most.\n\n## The bottom line\n\nFor most business apps, Flutter means you launch sooner, spend less and get a better product. That's a trade I'm happy to recommend."
+    },
+    {
+      "slug": "secure-by-default",
+      "title": "Secure by Default: 7 Habits I Follow in Every Mobile App",
+      "date": "2026-10-25",
+      "author": "Devraj Bhatta",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&q=70",
+      "tags": ["Security", "BestPractices"],
+      "description": "Security isn't a feature you bolt on at the end. These are the seven habits I build into every app from the first commit, so your users' data stays safe.",
+      "body": "Your users trust you with their data. Losing that trust is expensive, and usually avoidable. These are the habits I follow on every project.\n\n1. **Never trust the client.** Every rule that matters is enforced on the server, not just in the app.\n2. **Encrypt in transit and at rest.** HTTPS everywhere, and sensitive data stored encrypted on the device.\n3. **Keep secrets out of the app.** API keys that can do damage live on the server, never in the code you ship.\n4. **Lock down the database.** Access rules are written and tested before the first real user signs up.\n5. **Authenticate properly.** Proven auth providers, short-lived tokens and secure session handling.\n6. **Update dependencies.** Outdated packages are one of the most common ways apps get breached.\n7. **Log carefully.** Useful for debugging, but never logging passwords, tokens or personal data.\n\n## Why it matters\n\nNone of these are glamorous, and users will never see them. That's the point: security done well is invisible, right up until the day it saves you."
+    },
+    {
+      "slug": "tested-before-launch",
+      "title": "Tested Before Launch, Monitored After: My Release Checklist",
+      "date": "2026-10-10",
+      "author": "Devraj Bhatta",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=70",
+      "tags": ["Testing", "DevOps"],
+      "description": "Nobody wants a crash report at 2 a.m. Here is the checklist I run before every release, and how I keep an eye on apps once they're live.",
+      "body": "Launch day should be exciting, not terrifying. This is the checklist I run before any app goes out the door.\n\n## Before launch\n\n- Automated tests for the core flows: sign up, log in, and the one thing the app exists to do\n- Manual testing on real devices, old and new, small screens and large\n- Slow-network and offline testing, because real life has bad signal\n- A final pass on accessibility: text sizes, contrast and screen readers\n\n## After launch\n\n- Crash reporting switched on from day one\n- Analytics on the key actions, so we know what people actually use\n- A clear plan for hotfixes, so a bug can be fixed in hours, not weeks\n\n> Tested before launch, monitored after. You sleep, the app works.\n\nThat's the promise I make on every project."
+    },
+    {
+      "slug": "designing-a-calm-dashboard",
+      "title": "Designing a Calm Dashboard for a Busy SaaS Product",
+      "date": "2026-09-28",
+      "author": "Devraj Bhatta",
+      "image": "/assets/img/work-img-3.jpeg",
+      "tags": ["UIDesign", "SaaS"],
+      "description": "Dashboards tend to grow until nobody can read them. A few principles I use to keep busy products feeling calm, clear and easy to act on.",
+      "body": "A dashboard has one job: help someone understand what happened and decide what to do next. Most dashboards fail because they try to show everything.\n\n## Start with the question\n\nBefore drawing a single chart, I ask: *what does the user need to know in the first five seconds?* That answer goes at the top, big and clear. Everything else earns its place below.\n\n## Principles I keep coming back to\n\n- **One primary action per screen.** If everything is a button, nothing is.\n- **Show recent activity as a story.** A clean list with context beats a wall of numbers.\n- **Use colour for meaning, not decoration.** Green means good, red means act now.\n- **Leave white space.** It feels empty in a mockup and calm in real use.\n\n## The result\n\nA calm interface makes people faster and more confident, which is exactly what a busy business needs from its software."
+    },
+    {
+      "slug": "what-a-small-business-website-needs",
+      "title": "What a Small Business Website Really Needs",
+      "date": "2026-09-12",
+      "author": "Devraj Bhatta",
+      "image": "/assets/img/work-img-1.jpeg",
+      "tags": ["WebDesign", "SmallBusiness"],
+      "description": "You don't need a hundred pages or fancy animations. A great small business website does four things well, and turns visitors into customers.",
+      "body": "Many small businesses think they need a huge website. In reality, the best ones do a few things very well.\n\n## 1. Say what you do in one sentence\n\nVisitors decide in seconds whether they're in the right place. A clear headline beats a clever one.\n\n## 2. Make the next step obvious\n\nBook an appointment, call, or send a message. One clear button, repeated where it makes sense.\n\n## 3. Build trust\n\nReal photos, real testimonials, your location and how to reach you. People buy from people they trust.\n\n## 4. Be fast and mobile-friendly\n\nMost of your visitors are on a phone, often on a slow connection. A fast, clean site respects their time.\n\n---\n\nGet these four right and your website stops being a brochure and starts bringing in customers."
+    }
+  ]
+}

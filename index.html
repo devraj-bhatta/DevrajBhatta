@@ -22,12 +22,12 @@
   <meta name="theme-color" content="#317EFB">
 
   <!-- Favicons -->
-  <link href="/assets/img/Devraj - img.png" rel="icon">
-  <link href="/assets/img/Devraj - img.png" rel="apple-touch-icon">
+  <link href="/assets/img/favicon.png" rel="icon" type="image/png">
+  <link href="/assets/img/favicon.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
   <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&display=swap"
     rel="stylesheet">
 
   <!-- Vendor CSS Files -->
@@ -40,6 +40,7 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/blog.css" rel="stylesheet">
 
 
 </head>
@@ -61,6 +62,7 @@
         <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Projects</span></a>
         </li>
         <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
+        <li><a href="#testimonials" class="nav-link scrollto"><i class="bx bx-message-square-dots"></i> <span>Testimonials</span></a></li>
         <li><a href="#blogs" class="nav-link scrollto"><i class="bx bx-copy-alt"></i> <span>Blogs</span></a></li>
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
       </ul>
@@ -68,20 +70,204 @@
 
   </header><!-- End Header -->
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1 data-type="keywords">Devraj Bhatta</h1>
-      <p>I'm <span class="typed"
-          data-typed-items="App Developer, Software Engineer, Software Developer, Flutter Expert"></span>
-      </p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/devraj-bhatta/" target="_blank"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/devraj-bhatta" target="_blank"><i class="bx bxl-github"></i></a>
-        <a href="https://x.com/devraj__bhatta" target="_blank"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.facebook.com/samundra.bhatta.35" target="_blank"><i class="bx bxl-facebook"></i></a>
-        <a href="https://www.instagram.com/devraj__bhatta/" target="_blank"><i class="bx bxl-instagram"></i></a>
+  <!-- ======= Hero Section (scroll story) ======= -->
+  <section id="hero">
+    <div class="hero-sticky">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-blob blob-1"></span>
+        <span class="hero-blob blob-2"></span>
       </div>
+
+      <div class="container hero-container">
+        <div class="row align-items-center">
+
+          <!-- Left: headline -->
+          <div class="col-sm-5 hero-text">
+            <h1 data-type="keywords">
+              Building software that users <em class="accent-serif">love</em><br>
+              &amp; businesses <em class="accent-serif">trust.</em>
+            </h1>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/devrajbhatta/" target="_blank" aria-label="LinkedIn"><i
+                  class="bx bxl-linkedin"></i></a>
+              <a href="https://github.com/devraj-bhatta" target="_blank" aria-label="GitHub"><i
+                  class="bx bxl-github"></i></a>
+              <a href="https://x.com/devraj__bhatta" target="_blank" aria-label="X"><i class="bx bxl-twitter"></i></a>
+              <a href="https://www.facebook.com/samundra.bhatta.35" target="_blank" aria-label="Facebook"><i
+                  class="bx bxl-facebook"></i></a>
+              <a href="https://www.instagram.com/devraj__bhatta/" target="_blank" aria-label="Instagram"><i
+                  class="bx bxl-instagram"></i></a>
+            </div>
+          </div>
+
+          <!-- Right: animated night-street story -->
+          <div class="col-sm-7 hero-visual-col">
+            <div class="story-stage">
+              <svg class="story-progress" viewBox="0 0 100 100" aria-hidden="true">
+                <circle class="track" cx="50" cy="50" r="48" />
+                <circle class="bar" cx="50" cy="50" r="48" />
+              </svg>
+
+              <div class="story-frame">
+                <svg class="story-svg" viewBox="0 0 400 400" role="img"
+                  aria-label="Animated story on a moonlit street: a car drives by while you meet Devraj and ask for a fast, secure, reliable mobile app. He says he can build it.">
+                  <defs>
+                    <linearGradient id="sgSky" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#070d26" />
+                      <stop offset=".6" stop-color="#14214a" />
+                      <stop offset="1" stop-color="#243466" />
+                    </linearGradient>
+                    <radialGradient id="sgMoonGlow">
+                      <stop offset="0" stop-color="#fff6d5" stop-opacity=".45" />
+                      <stop offset="1" stop-color="#fff6d5" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="sgCone" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#ffd98a" stop-opacity=".5" />
+                      <stop offset="1" stop-color="#ffd98a" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="sgBeam" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#fff2b3" stop-opacity=".6" />
+                      <stop offset="1" stop-color="#fff2b3" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="sgDev" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#2f8cff" />
+                      <stop offset="1" stop-color="#0563bb" />
+                    </linearGradient>
+                    <linearGradient id="sgShoot" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#fff" stop-opacity="0" />
+                      <stop offset="1" stop-color="#fff" />
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Sky, stars, moon -->
+                  <rect width="400" height="400" fill="url(#sgSky)" />
+                  <g id="sStars"></g>
+                  <g class="shooting-star">
+                    <line x1="40" y1="40" x2="100" y2="62" stroke="url(#sgShoot)" stroke-width="2" stroke-linecap="round" />
+                  </g>
+                  <g id="sMoon">
+                    <circle cx="300" cy="72" r="80" fill="url(#sgMoonGlow)" class="moon-glow" />
+                    <circle cx="300" cy="72" r="26" fill="#fdf6d8" />
+                    <circle cx="291" cy="64" r="5.5" fill="#ece2b8" />
+                    <circle cx="309" cy="79" r="4" fill="#ece2b8" />
+                    <circle cx="297" cy="86" r="3" fill="#ece2b8" />
+                    <circle cx="312" cy="62" r="2.5" fill="#ece2b8" />
+                  </g>
+
+                  <!-- City skyline (generated) -->
+                  <g id="sCityFar" fill="#121b3d"></g>
+                  <g id="sCityNear" fill="#1a2550"></g>
+                  <g id="sWindows"></g>
+
+                  <!-- Road -->
+                  <rect x="0" y="236" width="400" height="58" fill="#151c33" />
+                  <rect x="0" y="236" width="400" height="3" fill="#2a355a" />
+                  <g id="sLane" fill="#f5d76e" opacity=".55"></g>
+
+                  <!-- The car -->
+                  <g id="sCar">
+                    <path d="M40 266 L120 250 L120 292 Z" fill="url(#sgBeam)" />
+                    <path d="M-38 280 L-38 268 Q-37 262 -28 261 L-16 260 L-6 249 Q-2 246 6 246 L18 246 Q24 246 28 251 L35 260 Q41 261 41 268 L41 280 Z"
+                      fill="#ef4f5f" />
+                    <path d="M-12 260 L-4 251 L4 251 L4 260 Z" fill="#9fd3ff" opacity=".9" />
+                    <path d="M8 251 L18 251 L25 260 L8 260 Z" fill="#9fd3ff" opacity=".9" />
+                    <rect x="-38" y="270" width="79" height="2" fill="#c93a49" />
+                    <rect x="37" y="263" width="5" height="4" rx="1" fill="#fff6c2" />
+                    <rect x="-39" y="264" width="4" height="5" rx="1" fill="#ff3b3b" />
+                    <g class="wheel" data-cx="-22">
+                      <circle cx="-22" cy="281" r="8" fill="#0b1020" />
+                      <circle cx="-22" cy="281" r="3.5" fill="#9aa7c7" />
+                      <rect x="-23" y="274" width="2" height="14" fill="#9aa7c7" />
+                    </g>
+                    <g class="wheel" data-cx="24">
+                      <circle cx="24" cy="281" r="8" fill="#0b1020" />
+                      <circle cx="24" cy="281" r="3.5" fill="#9aa7c7" />
+                      <rect x="23" y="274" width="2" height="14" fill="#9aa7c7" />
+                    </g>
+                  </g>
+
+                  <!-- Footpath -->
+                  <rect x="0" y="294" width="400" height="30" fill="#252f50" />
+                  <rect x="0" y="294" width="400" height="3" fill="#3a4775" />
+                  <g id="sTiles" stroke="#2e3961" stroke-width="1.5"></g>
+                  <rect x="0" y="324" width="400" height="76" fill="#0c1329" />
+
+                  <!-- Street lamps -->
+                  <g id="sLamps"></g>
+
+                  <!-- People -->
+                  <g id="sYou" class="person">
+                    <text class="tag" x="0" y="-78" text-anchor="middle">You</text>
+                    <g class="leg legB"><rect x="-3" y="-26" width="6" height="26" rx="3" fill="#1c2a55" /></g>
+                    <g class="arm armB"><rect x="-2.5" y="-46" width="5" height="22" rx="2.5" fill="#d98e0c" /></g>
+                    <rect x="-9" y="-50" width="18" height="27" rx="7" fill="#ffb020" />
+                    <g class="leg legF"><rect x="-3" y="-26" width="6" height="26" rx="3" fill="#2b3a67" /></g>
+                    <circle cy="-58" r="8" fill="#f1c27d" />
+                    <path d="M-8 -60 Q-7 -69 1 -68 Q8 -67 8 -61 Q3 -64 -8 -60 Z" fill="#5a3825" />
+                    <g class="arm armF"><rect x="-2.5" y="-46" width="5" height="22" rx="2.5" fill="#ffc24d" /></g>
+                  </g>
+                  <g id="sDev" class="person">
+                    <text class="tag" x="0" y="-78" text-anchor="middle">Devraj</text>
+                    <g transform="scale(-1 1)">
+                      <g class="leg legB"><rect x="-3" y="-26" width="6" height="26" rx="3" fill="#111827" /></g>
+                      <g class="arm armB"><rect x="-2.5" y="-46" width="5" height="22" rx="2.5" fill="#0a4f96" /></g>
+                      <rect x="-9" y="-50" width="18" height="27" rx="7" fill="#1f6fd1" />
+                      <g class="leg legF"><rect x="-3" y="-26" width="6" height="26" rx="3" fill="#1f2937" /></g>
+                      <circle cy="-58" r="8" fill="#e0ac69" />
+                      <path d="M-8 -60 Q-9 -70 0 -69 Q9 -69 8 -60 Q4 -66 -8 -60 Z" fill="#111" />
+                      <path d="M-6 -55 Q0 -48 6 -55 L6 -53 Q0 -45 -6 -53 Z" fill="#111" />
+                      <g class="arm armF"><rect x="-2.5" y="-46" width="5" height="22" rx="2.5" fill="#3b8cf0" /></g>
+                    </g>
+                  </g>
+
+                  <!-- Conversation (generated) -->
+                  <g id="sChat"></g>
+                </svg>
+              </div>
+
+              <!-- Ending: revealed from the moon -->
+              <div class="story-end" aria-hidden="true">
+                <div class="story-end-inner">
+                  <span class="story-end-label">The end? No, the beginning.</span>
+                  <h3>Let's build <em class="accent-serif">your</em> app.</h3>
+                  <div class="story-end-buttons">
+                    <a href="#contact" class="end-btn end-btn-solid scrollto" tabindex="-1">Contact me <i
+                        class="bx bx-right-arrow-alt"></i></a>
+                    <a href="#portfolio" class="end-btn end-btn-ghost scrollto" tabindex="-1">My projects</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Skip badge -->
+              <a href="#about" class="story-skip scrollto" aria-label="Skip the story">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <defs>
+                    <path id="skipPath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" />
+                  </defs>
+                  <text>
+                    <textPath href="#skipPath">SKIP THE STORY • SKIP THE STORY • </textPath>
+                  </text>
+                </svg>
+                <span class="skip-core"><i class="bx bx-down-arrow-alt"></i></span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave joining hero and About -->
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 140" preserveAspectRatio="none">
+        <path class="wave-back"
+          d="M0,64 C180,110 360,20 540,48 C720,76 900,128 1080,96 C1260,64 1350,40 1440,56 L1440,140 L0,140 Z" />
+        <path class="wave-mid"
+          d="M0,92 C200,60 380,120 600,100 C820,80 980,50 1180,78 C1300,94 1380,104 1440,96 L1440,140 L0,140 Z" />
+        <path class="wave-front"
+          d="M0,112 C240,92 420,132 720,118 C1000,104 1200,96 1440,116 L1440,140 L0,140 Z" />
+      </svg>
     </div>
   </section><!-- End Hero -->
 
@@ -110,7 +296,7 @@
 
         <div class="row">
           <div class="col-lg-4">
-            <img src="/assets/img/Devraj-img.png" class="img-fluid profile-picture" alt="">
+            <img src="/assets/img/devraj-about.jpg" class="img-fluid profile-picture" alt="Devraj Bhatta">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content about-details">
             <div class="row">
@@ -274,7 +460,7 @@
 
         <div class="row">
           <div class="col-lg-6">
-            <h3 class="resume-title">Sumary</h3>
+            <h3 class="resume-title">Summary</h3>
             <div class="resume-item pb-0">
               <h4>Devraj Bhatta</h4>
               <ul>
@@ -344,9 +530,9 @@
             </div> -->
 
             <div class="resume-item">
-              <h4><a href="https://www.linkedin.com/in/devraj-bhatta/details/certifications/" target="_blank">ONLINE
+              <h4><a href="https://www.linkedin.com/in/devrajbhatta/details/certifications/" target="_blank">ONLINE
                   COURSES AND TRAININGS </a></h4>
-              <h5><a href="https://www.linkedin.com/in/devraj-bhatta/details/certifications/" target="_blank"> Click to
+              <h5><a href="https://www.linkedin.com/in/devrajbhatta/details/certifications/" target="_blank"> Click to
                   open </a></h5>
               <p> <b> Coursera, Udemy, Harvard, Linkedin Learning, KMC etc.</b></p>
               <ul>
@@ -365,9 +551,9 @@
             <span><button class="text-center read-blog"> <a href="./blog.html" target="_blank">Read
                   Blogs</a></button></span>
             <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="light"
-              data-type="VERTICAL" data-vanity="devraj-bhatta" data-version="v1"><a
+              data-type="VERTICAL" data-vanity="devrajbhatta" data-version="v1"><a
                 class="badge-base__link LI-simple-link"
-                href="https://np.linkedin.com/in/devraj-bhatta?trk=profile-badge"></a></div>
+                href="https://np.linkedin.com/in/devrajbhatta?trk=profile-badge"></a></div>
 
 
 
@@ -378,18 +564,56 @@
           <div class="col-lg-6">
             <h3 class="resume-title">Professional Experience</h3>
             <div class="resume-item">
-              <h4>Billing Executive & IT Adminstrator</h4>
-              <h5>2025 Dec - 2026 July</h5>
-              <p><em>MN Hospital, Basundhara </em></p>
+              <h4>Founder</h4>
+              <h5>2026 July - Present</h5>
+              <p><em><a href="https://devrajb.com.np" target="_blank" rel="noopener">Silicon Infotech Pvt. Ltd.</a>,
+                  Kathmandu</em></p>
               <ul>
-                <li>Managed billing operations using computerized systems to ensure accurate financial documentation.
-                </li>
-                <li>Provided technical support by troubleshooting hardware, software, and network-related issues.</li>
-
-                <li>Maintained and managed office computer systems, software installations, and IT infrastructure.</li>
-
-                <li>Collaborated with different departments to improve digital workflows and optimize operational
-                  processes.</li>
+                <li>Delivered live, client-facing products across web, SaaS and mobile, including the Saya Tax &amp;
+                  Consulting website, the hooroo.ai AI receptionist and the Silicon school management platform.</li>
+                <li>Turned client ideas into launched products by owning the full cycle: discovery, UI design,
+                  development, deployment and post-launch support.</li>
+                <li>Earned repeat trust and strong client testimonials by keeping communication clear and treating
+                  every project as a long-term partnership.</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Application Developer</h4>
+              <h5>2026 July - Present</h5>
+              <p><em>Ramlaxman Innovation</em></p>
+              <ul>
+                <li>Ship mobile app features that work smoothly on every screen size by building responsive,
+                  reusable UI components.</li>
+                <li>Connect the app to live backend data by integrating REST APIs with proper loading and error
+                  handling.</li>
+                <li>Improve app speed and stability by profiling performance, fixing bugs at the root cause and
+                  testing before each release.</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Mobile Application Developer</h4>
+              <h5>2023 January - Present</h5>
+              <p><em>Upwork (Freelance)</em></p>
+              <ul>
+                <li>Delivered Android and iOS apps for international clients from a single Flutter codebase, cutting
+                  their development time and cost compared with building two native apps.</li>
+                <li>Gave clients real-time data, authentication and cloud storage without managing servers by
+                  building on Firebase.</li>
+                <li>Kept clients coming back by shipping on time, fixing issues fast and improving the performance of
+                  existing apps.</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Billing Executive &amp; IT Administrator</h4>
+              <h5>2025 December - 2026 July</h5>
+              <p><em>MN Hospital, Basundhara, Kathmandu</em></p>
+              <ul>
+                <li>Kept patient billing accurate and fast by running daily transactions through the computerised
+                  billing system and maintaining clean records.</li>
+                <li>Reduced staff downtime by acting as first-line IT support and resolving computer, software and
+                  network issues on the spot.</li>
+                <li>Helped departments work more efficiently by improving how they used digital tools in their daily
+                  workflows.</li>
               </ul>
             </div>
             <!-- <div class="resume-item">
@@ -430,56 +654,84 @@
           <h2>Projects</h2>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="/assets/img/Samachar Hub.png" class="img-fluid" alt="Project Image">
-              <div class="portfolio-links">
-                <a href="https://samacharhub.netlify.app/" title="More Details" target="_blank"><i
-                    class="bx bx-show"></i></a>
+        <!-- Featured project: Gather -->
+        <div class="featured-project" data-aos="fade-up">
+          <div class="row g-0 align-items-center">
+            <div class="col-lg-7">
+              <div class="featured-project-media">
+                <img src="assets/img/Gather_Available_Banner.png" class="img-fluid"
+                  alt="Gather app — share photos and videos from every event in one private group" loading="lazy">
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="featured-project-body">
+                <h3>Gather</h3>
+                <p class="project-tagline">Everyone's moments, <em class="accent-serif">together.</em></p>
+                <p>Share photos and videos from every event in one private group.</p>
+                <!-- TODO: replace href="#" with the real store URLs -->
+                <div class="store-buttons">
+                  <a href="#" class="store-btn" target="_blank" rel="noopener" aria-label="Download on the App Store">
+                    <i class="bx bxl-apple"></i>
+                    <span><small>Download on the</small>App Store</span>
+                  </a>
+                  <a href="#" class="store-btn" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+                    <i class="bx bxl-play-store"></i>
+                    <span><small>Get it on</small>Google Play</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
+        </div>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/Inspire Hub.png" class="img-fluid" alt="Project Image">
-              <div class="portfolio-links">
-                <a href="https://inspirehubb.netlify.app/" title="More Details" target="_blank"><i
-                    class="bx bx-show"></i></a>
+        <div class="row project-grid" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="col-lg-4 col-md-6 d-flex">
+            <a class="project-card" href="https://www.sayatax.com.np/" target="_blank" rel="noopener">
+              <div class="project-card-img">
+                <img src="assets/img/work-img-1.jpeg" alt="Saya Tax & Consulting Service website" loading="lazy">
               </div>
-            </div>
+              <div class="project-card-body">
+                <span class="project-type">Client Website</span>
+                <h4>Saya Tax &amp; Consulting</h4>
+                <p>Website for a tax and business consulting firm in Kathmandu, with service listings and online
+                  appointment booking.</p>
+                <span class="project-link">sayatax.com.np <i class="bx bx-link-external"></i></span>
+              </div>
+            </a>
           </div>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/Attendance System.png" class="img-fluid" alt="Project Image">
-              <div class="portfolio-links">
-                <a href="https://github.com/devraj-bhatta/Attendance_system_using_C_Programming" title="More Details"
-                  target="_blank"><i class="bx bx-show"></i></a>
+          <div class="col-lg-4 col-md-6 d-flex">
+            <a class="project-card" href="https://lowfocation.site/" target="_blank" rel="noopener">
+              <div class="project-card-img">
+                <img src="assets/img/work-img-3.jpeg" alt="hooroo.ai AI receptionist web app" loading="lazy">
               </div>
-            </div>
-          </div> -->
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery"
-                  class="portfolio-lightbox" title="Devraj's Blog"><i class="bx bx-plus"></i></a>
-                <a href="https://devrajsblog.netlify.app/" title="More Details" target="_blank"><i class="bx bx-link"></i></a>
+              <div class="project-card-body">
+                <span class="project-type">SaaS · AI</span>
+                <h4>hooroo.ai</h4>
+                <p>An AI receptionist for Australian businesses that answers calls 24/7, takes messages and books
+                  appointments, with a dashboard for call history and transcripts.</p>
+                <span class="project-link">lowfocation.site <i class="bx bx-link-external"></i></span>
               </div>
-            </div>
-          </div> -->
+            </a>
+          </div>
 
+          <div class="col-lg-4 col-md-6 d-flex">
+            <a class="project-card" href="https://siliconinfo.tech/" target="_blank" rel="noopener">
+              <div class="project-card-img">
+                <img src="assets/img/work-img-4.jpeg" alt="Silicon school management software" loading="lazy">
+              </div>
+              <div class="project-card-body">
+                <span class="project-type">Web &amp; Mobile</span>
+                <h4>Silicon School Management</h4>
+                <p>School management software covering students, attendance, fees, exams, transport and notices,
+                  with a web dashboard and a mobile app.</p>
+                <span class="project-link">siliconinfo.tech <i class="bx bx-link-external"></i></span>
+              </div>
+            </a>
+          </div>
 
         </div>
-        <span class="moreprojects">
-          <!-- <button class="text-center more-projects "> <a href="./projects/projects.html"
-              target="_blank">More Projects</a></button> -->
-          <h4> <a href="#">Building...</a></h4>
-        </span>
 
 
 
@@ -619,175 +871,78 @@
     </section><!-- End Services Section -->
 
     <!-- ======= Testimonials Section ======= -->
-    <!-- <section id="testimonials" class="testimonials section-bg">
+    <section id="testimonials" class="testimonials section-bg">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
           <h2>Testimonials</h2>
         </div>
 
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
+        <div class="row testimonial-grid">
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium
-                  quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
+          <div class="col-lg-8 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="t-card t-card-photo">
+              <img src="assets/img/customer-bg.png" alt="Tirtha GC, Founder of Saya Tax & Consulting Service"
+                loading="lazy">
+              <div class="t-card-overlay">
+                <span class="t-label"><i class="bx bxs-quote-alt-left"></i> Customer Story</span>
+                <p class="t-quote">“Devraj Bhatta's expertise transformed my vision into success!”</p>
+                <div class="t-author">
+                  <h4>Tirtha GC</h4>
+                  <span>Founder, Saya Tax &amp; Consulting Service</span>
+                </div>
               </div>
             </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis
-                  quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim
-                  tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit
-                  minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa
-                  labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-
           </div>
-          <div class="swiper-pagination"></div>
+
+          <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="t-card t-card-stat">
+              <span class="t-label">Facts &amp; Numbers</span>
+              <div>
+                <div class="t-stat">97<span>%</span></div>
+                <p>of clients recommend my services.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="t-card t-card-dark">
+              <span class="t-label"><i class="bx bxs-quote-alt-left"></i> Customer Story</span>
+              <p class="t-quote">“Their creativity and attention to detail transformed our brand.”</p>
+              <img src="assets/img/customer-stories.jpg" alt="Brand product photography" loading="lazy">
+            </div>
+          </div>
+
+          <div class="col-lg-8 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="t-card t-card-light">
+              <span class="t-label"><i class="bx bxs-quote-alt-left"></i> Customer Story</span>
+              <p class="t-quote t-quote-lg">“From the initial consultation to the final launch, Devraj Bhatta
+                delivered beyond our expectations.”</p>
+              <div class="t-author">
+                <h4>Simon Thompson</h4>
+                <span>Founder, Hooroo AI</span>
+              </div>
+            </div>
+          </div>
+
         </div>
 
       </div>
-    </section> -->
-    <!-- End Testimonials Section -->
+    </section><!-- End Testimonials Section -->
 
 
     <!-- ======= Blog Section ======= -->
     <section id="blogs">
-      <div class="container">
+      <div class="container" data-aos="fade-up">
 
         <div class="section-title">
           <h2>Blogs</h2>
         </div>
 
-        <div id="latestBlogs">
+        <div class="posts-grid" data-posts="latest" data-limit="3" aria-live="polite"></div>
 
-          <div class="blog-card">
-            <div class="blog-image">
-              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=60" alt="">
-            </div>
-            <div class="blog-content">
-              <p class="blog-date">Jun 24, 2026</p>
-              <h3>Introduction to Quantum Computing for Web Developers</h3>
-              <p class="blog-summary">A practical look at what quantum computing actually means, and why it matters even
-                if you mostly write JavaScript.</p>
-              <a href="#" class="blog-btn">Read More →</a>
-            </div>
-          </div>
-
-          <div class="blog-card">
-            <div class="blog-image">
-              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=60" alt="">
-            </div>
-            <div class="blog-content">
-              <p class="blog-date">Jun 12, 2026</p>
-              <h3>Building Scalable Cloud Solutions with AWS and Azure</h3>
-              <p class="blog-summary">Notes from deploying a real client project across two cloud providers, including
-                the mistakes I'd avoid next time.</p>
-              <a href="#" class="blog-btn">Read More →</a>
-            </div>
-          </div>
-
-          <div class="blog-card">
-            <div class="blog-image">
-              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=60" alt="">
-            </div>
-            <div class="blog-content">
-              <p class="blog-date">May 30, 2026</p>
-              <h3>CI/CD Pipelines That Don't Wake You Up at 2AM</h3>
-              <p class="blog-summary">A short guide to automating deployments without turning your pipeline into a
-                second job.</p>
-              <a href="#" class="blog-btn">Read More →</a>
-            </div>
-          </div>
-
-          <div class="blog-card">
-            <div class="blog-image">
-              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=60" alt="">
-            </div>
-            <div class="blog-content">
-              <p class="blog-date">May 18, 2026</p>
-              <h3>Designing UI That Doesn't Look AI-Generated</h3>
-              <p class="blog-summary">Some honest reflections on Figma, design systems, and learning to spot
-                generic-looking interfaces.</p>
-              <a href="#" class="blog-btn">Read More →</a>
-            </div>
-          </div>
-
-          <div class="blog-card">
-            <div class="blog-image">
-              <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=60" alt="">
-            </div>
-            <div class="blog-content">
-              <p class="blog-date">May 3, 2026</p>
-              <h3>From Padmashree College to Freelance Developer</h3>
-              <p class="blog-summary">A personal post on what the last two years of learning Flutter, React, and Laravel
-                actually looked like.</p>
-              <a href="#" class="blog-btn">Read More →</a>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="more-blogs-wrap">
-          <a href="./blog.html" class="more-blogs-link">More Blogs</a>
+        <div class="posts-more">
+          <a href="/blog.html" class="posts-more-btn">View all posts <i class="bx bx-right-arrow-alt"></i></a>
         </div>
 
       </div>
@@ -874,7 +1029,7 @@
       <h3>Devraj Bhatta</h3>
       <p>
       <div class="social-links">
-        <a href="https://www.linkedin.com/in/devraj-bhatta/" target="_blank"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://www.linkedin.com/in/devrajbhatta/" target="_blank"><i class="bx bxl-linkedin"></i></a>
         <a href="https://github.com/devraj-bhatta" target="_blank"><i class="bx bxl-github"></i></a>
         <a href="https://x.com/devraj__bhatta" target="_blank"><i class="bx bxl-twitter"></i></a>
         <a href="https://www.facebook.com/samundra.bhatta.35" target="_blank"><i class="bx bxl-facebook"></i></a>
@@ -904,10 +1059,11 @@
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="blog.js"></script>
+  <script src="assets/js/posts.js"></script>
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/hero-story.js"></script>
 
   <!-- Font Awesome-->
   <script src="https://kit.fontawesome.com/e9e0ee9015.js" crossorigin="anonymous"></script>

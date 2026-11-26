@@ -1,0 +1,81 @@
+# Blog editor settings (Sveltia CMS)
+# Open https://devrajbhatta.com.np/admin/ and sign in with a GitHub token.
+# Every "Save" commits to the repo; Vercel / GitHub Pages then redeploys the site.
+
+backend:
+  name: github
+  repo: devraj-bhatta/DevrajBhatta
+  branch: main
+  commit_messages:
+    update: "Blog: update posts"
+
+site_url: https://devrajbhatta.com.np
+display_url: https://devrajbhatta.com.np
+logo_url: /assets/img/favicon.png
+
+# Images you upload in the editor are saved here
+media_folder: assets/img/blog
+public_folder: /assets/img/blog
+
+collections:
+  - name: blog
+    label: Blog
+    icon: edit_note
+    files:
+      - name: posts
+        label: Blog posts
+        file: blog/posts.json
+        fields:
+          - name: posts
+            label: Posts
+            label_singular: Post
+            widget: list
+            add_to_top: true
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - name: title
+                label: Title
+                widget: string
+
+              - name: slug
+                label: URL slug (optional)
+                widget: string
+                required: false
+                hint: "Leave empty to create it from the title. Example: how-i-built-gather"
+
+              - name: date
+                label: Publish date
+                widget: datetime
+                format: YYYY-MM-DD
+                date_format: YYYY-MM-DD
+                time_format: false
+
+              - name: author
+                label: Author
+                widget: string
+                default: Devraj Bhatta
+
+              - name: image
+                label: Cover image
+                widget: image
+                hint: "Landscape images (about 1200×750) look best."
+
+              - name: tags
+                label: Tags
+                widget: list
+                hint: "Without the #, e.g. Flutter, Security"
+
+              - name: description
+                label: Short description
+                widget: text
+                hint: "1–2 sentences shown on the blog cards."
+
+              - name: body
+                label: Post
+                widget: markdown
+
+              - name: draft
+                label: Draft (hide from the website)
+                widget: boolean
+                default: false
+                required: false
