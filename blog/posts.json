@@ -1,0 +1,17 @@
+{
+  "posts": [
+    {
+      "title": "Demo Ho",
+      "slug": "demo",
+      "date": "2026-11-26",
+      "author": "Devraj Bhatta",
+      "image": "/assets/img/blog/Devraj.jpeg",
+      "tags": [
+        "demo"
+      ],
+      "description": "Demo",
+      "body": "Hello",
+      "draft": false
+    }
+  ]
+}
