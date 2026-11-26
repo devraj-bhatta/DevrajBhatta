@@ -1,0 +1,49 @@
+# Builds the blog index / RSS / sitemap and deploys the site to GitHub Pages.
+# Runs on every push to main (including posts saved from the /admin editor).
+# One-time setup: GitHub repo → Settings → Pages → Source: "GitHub Actions".
+name: Build & deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install the Markdown renderer
+        run: npm install --no-save --no-package-lock marked@12.0.2
+
+      - name: Build blog (static post pages, index, RSS feed, sitemap)
+        run: node scripts/build-blog.mjs --prerender
+
+      - name: Remove build-only files from the published site
+        run: rm -rf node_modules scripts
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

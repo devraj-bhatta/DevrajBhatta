@@ -1,81 +1,117 @@
 # Blog editor settings (Sveltia CMS)
-# Open https://devrajbhatta.com.np/admin/ and sign in with a GitHub token.
-# Every "Save" commits to the repo; Vercel / GitHub Pages then redeploys the site.
+# Open https://devrajbhatta.com.np/admin/ and sign in with your GitHub token.
+# Each post is one file in blog/posts/. Saving commits to GitHub, and the
+# "Build & deploy site" GitHub Action publishes it in about a minute.
 
 backend:
   name: github
   repo: devraj-bhatta/DevrajBhatta
   branch: main
   commit_messages:
-    update: "Blog: update posts"
+    create: "Blog: publish “{{slug}}”"
+    update: "Blog: update “{{slug}}”"
+    delete: "Blog: delete “{{slug}}”"
+    uploadMedia: "Blog: upload {{path}}"
+    deleteMedia: "Blog: delete {{path}}"
 
 site_url: https://devrajbhatta.com.np
 display_url: https://devrajbhatta.com.np
 logo_url: /assets/img/favicon.png
 
-# Images you upload in the editor are saved here
+# Images uploaded in the editor are saved here
 media_folder: assets/img/blog
 public_folder: /assets/img/blog
 
+slug:
+  encoding: ascii
+  clean_accents: true
+
 collections:
-  - name: blog
-    label: Blog
+  - name: posts
+    label: Blog posts
+    label_singular: Post
     icon: edit_note
-    files:
-      - name: posts
-        label: Blog posts
-        file: blog/posts.json
+    folder: blog/posts
+    extension: json
+    format: json
+    create: true
+    delete: true
+    # The file name (and the post URL) is made from the title
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{date}}"
+    sortable_fields: [date, title, category]
+    preview_path: "post.html?slug={{slug}}"
+    view_filters:
+      - label: Drafts
+        field: draft
+        pattern: true
+      - label: Featured
+        field: featured
+        pattern: true
+    view_groups:
+      - label: Category
+        field: category
+    fields:
+      - name: title
+        label: Title
+        widget: string
+
+      - name: date
+        label: Publish date
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+
+      - name: author
+        label: Author
+        widget: string
+        default: Devraj Bhatta
+
+      - name: category
+        label: Category
+        widget: select
+        options: ["AI", "Flutter", "Sales Tech", "Mobile Apps", "Security", "Business", "Development", "Case Study"]
+        default: Flutter
+
+      - name: tags
+        label: Tags
+        widget: list
+        hint: "Without the #, e.g. Flutter, Security"
+
+      - name: image
+        label: Cover image
+        widget: image
+        hint: "Landscape (about 1200×750) looks best."
+
+      - name: description
+        label: Short description
+        widget: text
+        hint: "1–2 sentences shown on the blog cards and in search results."
+
+      - name: featured
+        label: Featured (show at the top of the blog page)
+        widget: boolean
+        default: false
+        required: false
+
+      - name: draft
+        label: Draft (hide from the website)
+        widget: boolean
+        default: false
+        required: false
+
+      - name: body
+        label: Post
+        widget: markdown
+
+      - name: sources
+        label: Sources / citations
+        label_singular: Source
+        widget: list
+        required: false
+        summary: "{{fields.title}}"
         fields:
-          - name: posts
-            label: Posts
-            label_singular: Post
-            widget: list
-            add_to_top: true
-            summary: "{{fields.date}} · {{fields.title}}"
-            fields:
-              - name: title
-                label: Title
-                widget: string
-
-              - name: slug
-                label: URL slug (optional)
-                widget: string
-                required: false
-                hint: "Leave empty to create it from the title. Example: how-i-built-gather"
-
-              - name: date
-                label: Publish date
-                widget: datetime
-                format: YYYY-MM-DD
-                date_format: YYYY-MM-DD
-                time_format: false
-
-              - name: author
-                label: Author
-                widget: string
-                default: Devraj Bhatta
-
-              - name: image
-                label: Cover image
-                widget: image
-                hint: "Landscape images (about 1200×750) look best."
-
-              - name: tags
-                label: Tags
-                widget: list
-                hint: "Without the #, e.g. Flutter, Security"
-
-              - name: description
-                label: Short description
-                widget: text
-                hint: "1–2 sentences shown on the blog cards."
-
-              - name: body
-                label: Post
-                widget: markdown
-
-              - name: draft
-                label: Draft (hide from the website)
-                widget: boolean
-                default: false
-                required: false
+          - { name: title, label: Title, widget: string }
+          - { name: url, label: Link, widget: string }
