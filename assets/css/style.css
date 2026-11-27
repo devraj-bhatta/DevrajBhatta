@@ -1472,6 +1472,62 @@ ul a #download-resume {
   margin-bottom: 0;
 }
 
+/* Whole card is clickable: the title link stretches over the card */
+.services .icon-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.services .icon-box .service-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.services .icon-box .service-link:focus-visible {
+  outline: none;
+}
+
+.services .icon-box:focus-within {
+  outline: 2px solid #0563bb;
+  outline-offset: 3px;
+}
+
+.services .icon-box:hover h4 a {
+  color: #0563bb;
+}
+
+.services .icon-box .service-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 22px;
+  color: #0563bb;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.services .icon-box .service-more i {
+  font-size: 18px;
+  transition: transform 0.25s;
+}
+
+.services .icon-box:hover {
+  transform: translateY(-4px);
+}
+
+.services .icon-box:hover .service-more i {
+  transform: translateX(4px);
+}
+
 .services .icon-box:hover {
   border-color: #fff;
   box-shadow: 0px 0 35px 0 rgba(0, 0, 0, 0.08);
