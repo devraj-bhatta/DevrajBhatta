@@ -1013,6 +1013,39 @@ ul a #download-resume {
   color: #555;
 }
 
+/* Nepali Payment Speaker: the app's own green instead of Gather's blue */
+.featured-project-nps .featured-project-media {
+  display: flex;
+  align-items: center;
+  background: #0e7a4b;
+}
+
+.featured-project-nps h3 a {
+  color: #0e7a4b;
+}
+
+.featured-project-nps .featured-project-note {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.featured-project-nps .store-buttons {
+  align-items: center;
+  gap: 18px;
+}
+
+.featured-project-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #0e7a4b;
+  font-weight: 600;
+}
+
+.featured-project-more:hover {
+  color: #0a5a37;
+}
+
 .project-features {
   list-style: none;
   padding: 0;

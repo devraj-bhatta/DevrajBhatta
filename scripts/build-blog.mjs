@@ -94,6 +94,7 @@ const urls = [
   { loc: `${SITE}/`, lastmod: today, priority: '1.0' },
   { loc: `${SITE}/blog.html`, lastmod: full[0]?.date || today, priority: '0.9' },
   ...full.map((p) => ({ loc: SITE + pageUrl(p), lastmod: p.updated || p.date, priority: '0.8' })),
+  { loc: `${SITE}/nepali-payment-speaker.html`, lastmod: '2026-12-29', priority: '0.8' },
   ...['website-development', 'flutter-app-development', 'ai-integration-backend', 'devops', 'ui-ux-design', 'graphics-design',
     'ai-automation', 'video-editing-ai-video', 'digital-marketing']
     .map((s) => ({ loc: `${SITE}/services/${s}.html`, lastmod: '2026-11-27', priority: '0.7' })),
